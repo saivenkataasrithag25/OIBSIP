@@ -1,0 +1,236 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: 'Poppins', sans-serif;
+    color: #263238;
+    line-height: 1.7;
+}
+.hero {
+    min-height: 450px;
+    background: linear-gradient(
+        135deg,
+        #102a43,
+        #243b55,
+        #486581
+    );
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 20px;
+    color: white;
+}
+.hero-content {
+    max-width: 850px;
+}
+.subtitle {
+    color: #f4c56a;
+    letter-spacing: 3px;
+    font-size: 13px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 52px;
+    margin-bottom: 15px;
+}
+.tagline {
+    font-size: 17px;
+    color: #e0e7ef;
+    margin-bottom: 30px;
+}
+.hero-button {
+    display: inline-block;
+    background: #f4c56a;
+    color: #102a43;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+.hero-button:hover {
+    background: white;
+    transform: translateY(-3px);
+}
+.image-section {
+    background: #f4f1ea;
+    text-align: center;
+    padding: 55px 20px;
+}
+.image-section img {
+    width: 260px;
+    max-width: 100%;
+    height: 310px;
+    object-fit: cover;
+    border: 7px solid white;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+.image-caption {
+    margin-top: 15px;
+    font-weight: 600;
+}
+.image-credit {
+    font-size: 12px;
+    margin-top: 5px;
+}
+.image-credit a {
+    color: #245b80;
+}
+.section {
+    padding: 70px 20px;
+}
+.container {
+    max-width: 950px;
+    margin: auto;
+}
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    text-align: center;
+    color: #17324d;
+    margin-bottom: 12px;
+}
+.heading-line {
+    width: 65px;
+    height: 4px;
+    background: #d69e36;
+    margin: 0 auto 40px;
+    border-radius: 5px;
+}
+.about {
+    background: #ffffff;
+}
+.about p {
+    margin-bottom: 20px;
+    text-align: justify;
+    font-size: 15px;
+    color: #4b5563;
+}
+.timeline-section {
+    background: #edf2f6;
+}
+.timeline {
+    max-width: 750px;
+    margin: auto;
+    position: relative;
+}
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 85px;
+    top: 10px;
+    bottom: 10px;
+    width: 3px;
+    background: #d69e36;
+}
+.timeline-item {
+    display: flex;
+    gap: 35px;
+    margin-bottom: 30px;
+    position: relative;
+}
+.year {
+    min-width: 85px;
+    font-weight: 700;
+    color: #b47c1e;
+    font-size: 17px;
+    text-align: right;
+    padding-top: 5px;
+}
+.timeline-content {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+.timeline-content h3 {
+    color: #17324d;
+    margin-bottom: 5px;
+    font-size: 18px;
+}
+.timeline-content p {
+    color: #596575;
+    font-size: 14px;
+}
+.quote-section {
+    background: #17324d;
+    color: white;
+    text-align: center;
+    padding: 75px 20px;
+}
+.quote-section h2 {
+    color: #f4c56a;
+}
+blockquote {
+    max-width: 750px;
+    margin: 30px auto 15px;
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-style: italic;
+    line-height: 1.6;
+}
+.quote-author {
+    color: #f4c56a;
+    font-weight: 600;
+}
+footer {
+    background: #0c1d2b;
+    color: #cbd5e1;
+    text-align: center;
+    padding: 25px 15px;
+    font-size: 13px;
+}
+@media (max-width: 600px) {
+    .hero {
+        min-height: 380px;
+    }
+    .hero h1 {
+        font-size: 35px;
+    }
+    .subtitle {
+        font-size: 11px;
+        letter-spacing: 2px;
+    }
+    .tagline {
+        font-size: 14px;
+    }
+    h2 {
+        font-size: 27px;
+    }
+    .image-section img {
+        width: 220px;
+        height: 270px;
+    }
+    .timeline::before {
+        left: 65px;
+    }
+    .timeline-item {
+        gap: 20px;
+    }
+    .year {
+        min-width: 65px;
+        font-size: 14px;
+    }
+    .timeline-content {
+        padding: 15px;
+    }
+    .timeline-content h3 {
+        font-size: 16px;
+    }
+    blockquote {
+        font-size: 20px;
+    }
+    .about p {
+        text-align: left;
+    }
+}
