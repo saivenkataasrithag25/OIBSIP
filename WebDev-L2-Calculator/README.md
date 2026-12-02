@@ -61,7 +61,7 @@ Through this project, I gained practical experience in:
 
 ## Author
 
-**Galla Sai Venkata Asritha**
+Galla Sai Venkata Asritha
 
 ---
 
