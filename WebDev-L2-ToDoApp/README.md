@@ -28,7 +28,7 @@ and manage their daily tasks.
 3. Open index.html in your browser.
 
 ## Author
-Your Name
+Galla Sai Venkata Asritha
 
 ## Internship
 OASIS INFOBYTE - Web Development Internship
